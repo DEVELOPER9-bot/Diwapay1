@@ -1,0 +1,276 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+
+<title>DiwaPay</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+<style>
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:'Poppins',sans-serif;
+}
+
+body{
+background:#07040f;
+color:white;
+overflow-x:hidden;
+}
+
+body::before{
+content:'';
+position:fixed;
+width:500px;
+height:500px;
+background:#7b2cff;
+filter:blur(180px);
+top:-120px;
+left:-120px;
+opacity:.35;
+z-index:-1;
+}
+
+body::after{
+content:'';
+position:fixed;
+width:500px;
+height:500px;
+background:#f7c14b;
+filter:blur(180px);
+bottom:-150px;
+right:-100px;
+opacity:.18;
+z-index:-1;
+}
+
+.container{
+padding:25px;
+max-width:500px;
+margin:auto;
+}
+
+.hero{
+text-align:center;
+padding-top:30px;
+animation:fadeUp 1s ease;
+}
+
+.logo{
+width:130px;
+height:130px;
+border-radius:35px;
+box-shadow:
+0 0 25px #7b2cff,
+0 0 50px rgba(123,44,255,.5);
+margin-bottom:20px;
+object-fit:cover;
+}
+
+.title{
+font-size:42px;
+font-weight:700;
+background:linear-gradient(to right,#ffffff,#f5c76a);
+-webkit-background-clip:text;
+-webkit-text-fill-color:transparent;
+}
+
+.subtitle{
+margin-top:12px;
+font-size:15px;
+color:#c9c9c9;
+line-height:1.7;
+}
+
+.glass{
+margin-top:30px;
+background:rgba(255,255,255,.06);
+border:1px solid rgba(255,255,255,.08);
+backdrop-filter:blur(12px);
+padding:22px;
+border-radius:28px;
+box-shadow:0 0 30px rgba(123,44,255,.15);
+}
+
+.card-title{
+font-size:23px;
+font-weight:600;
+margin-bottom:15px;
+color:#f7c14b;
+}
+
+.features{
+display:flex;
+flex-direction:column;
+gap:15px;
+margin-top:10px;
+}
+
+.feature{
+background:rgba(255,255,255,.04);
+padding:16px;
+border-radius:18px;
+font-size:15px;
+border:1px solid rgba(255,255,255,.05);
+}
+
+.highlight{
+color:#f7c14b;
+font-weight:600;
+}
+
+.phone{
+margin-top:40px;
+display:flex;
+justify-content:center;
+animation:float 3s ease-in-out infinite;
+}
+
+.phone img{
+width:260px;
+border-radius:35px;
+box-shadow:
+0 0 35px rgba(123,44,255,.4),
+0 0 70px rgba(247,193,75,.15);
+}
+
+.buttons{
+margin-top:35px;
+display:flex;
+flex-direction:column;
+gap:18px;
+}
+
+.btn{
+text-decoration:none;
+padding:18px;
+border-radius:18px;
+font-size:17px;
+font-weight:600;
+text-align:center;
+transition:.3s;
+}
+
+.btn-primary{
+background:linear-gradient(135deg,#7b2cff,#a855f7);
+color:white;
+box-shadow:0 0 30px rgba(123,44,255,.5);
+}
+
+.btn-primary:hover{
+transform:scale(1.03);
+}
+
+.btn-secondary{
+background:linear-gradient(135deg,#f7c14b,#ffdd8d);
+color:black;
+font-weight:700;
+box-shadow:0 0 30px rgba(247,193,75,.3);
+}
+
+.footer{
+margin-top:45px;
+text-align:center;
+font-size:13px;
+color:#999;
+padding-bottom:30px;
+}
+
+@keyframes fadeUp{
+from{
+opacity:0;
+transform:translateY(30px);
+}
+to{
+opacity:1;
+transform:translateY(0);
+}
+}
+
+@keyframes float{
+0%{
+transform:translateY(0px);
+}
+50%{
+transform:translateY(-10px);
+}
+100%{
+transform:translateY(0px);
+}
+}
+</style>
+</head>
+
+<body>
+
+<div class="container">
+
+<div class="hero">
+
+<img src="logo.png" class="logo">
+
+<h1 class="title">DiwaPay</h1>
+
+<p class="subtitle">
+Earn passive income with DiwaPay’s modern buy & sell platform.<br>
+Get up to <span class="highlight">4% commission</span> from every successful order.
+</p>
+
+</div>
+
+<div class="glass">
+
+<h2 class="card-title">Why Choose DiwaPay?</h2>
+
+<div class="features">
+
+<div class="feature">
+💸 Daily earning opportunities with active marketplace orders
+</div>
+
+<div class="feature">
+⚡ Fast withdrawals and smooth user experience
+</div>
+
+<div class="feature">
+🔥 Invite users and earn up to <span class="highlight">4% commission</span>
+</div>
+
+<div class="feature">
+🔒 Secure platform with growing community support
+</div>
+
+</div>
+
+</div>
+
+<div class="phone">
+<img src="logo.png">
+</div>
+
+<div class="buttons">
+
+<a href="https://mobile.diwapay.com/#/pages/auth/register?invite=C5Ts2d"
+class="btn btn-primary">
+JOIN DIWAPAY
+</a>
+
+<a href="https://t.me/+JPMfidVlAR5kZDM1"
+class="btn btn-secondary">
+JOIN TELEGRAM CHANNEL
+</a>
+
+</div>
+
+<div class="footer">
+© 2026 DiwaPay • All Rights Reserved
+</div>
+
+</div>
+
+</body>
+</html>
